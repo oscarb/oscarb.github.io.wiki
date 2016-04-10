@@ -5,6 +5,8 @@ Useful documentation during development
 
 ### SVG
 
+* https://svgontheweb.com/
+
 **What tag to use when animating SVG:s?**
 
 | | CSS Interactions             | CSS Animations           | SVG Animations (SMIL)          |
